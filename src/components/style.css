@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-zinc-950 flex flex-col items-center;
+}
+
+h1 {
+  @apply text-6xl text-white font-semibold mt-10;
+}
+
+.gallery {
+  @apply flex flex-wrap gap-4 p-10 w-9/10 justify-center;
+}
+
+.gallery .image {
+  @apply cursor-pointer rounded-lg contain-content border-2 border-zinc-900;
+}
+
+.gallery .image img {
+  @apply h-64 md:h-96 w-auto rounded-lg hover:scale-105 hover:opacity-70 transition;
+}
